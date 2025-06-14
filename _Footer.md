@@ -1,1 +1,1 @@
-basado en hechos reales
+Advertencia: Los comandos pueden estar desactualizados
