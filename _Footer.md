@@ -1,1 +1,1 @@
-Advertencia: Los comandos pueden estar desactualizados
+Advertencia: Los comandos pueden estar desactualizados y la mayoria se usa como referencia.
